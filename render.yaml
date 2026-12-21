@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: split-excel-app  # 服务名称，可自定义
+    runtime: python
+    plan: free             # 或 starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run split_excel_app.py --server.port $PORT --server.address 0.0.0.0
